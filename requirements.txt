@@ -1,0 +1,10 @@
+langgraph
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+langchain-core
+langchain-groq
+langchain-mcp-adapters
+mcp
+python-dotenv
+streamlit
+requests
